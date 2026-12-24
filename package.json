@@ -1,0 +1,8 @@
+{
+  "name": "yb-a73-open",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Own-account test. Reports one planted marker variable (YB_A73_MARK) to our own server and nothing else.",
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "postinstall": "node mark.js install" },
+  "dependencies": { "next": "^15.5.0", "react": "^19.0.0", "react-dom": "^19.0.0" }
+}
